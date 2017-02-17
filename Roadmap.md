@@ -1,4 +1,4 @@
-# Goals
+# Roadmap
 | Goal | Status |
 |------|----------------|
 |1. Improve GPU emulation with a basic interpreter for scalar, vector, SIMD, memory and other instructions, including documented (and reverse-engineered) registers & compute operations| Very early stages |
